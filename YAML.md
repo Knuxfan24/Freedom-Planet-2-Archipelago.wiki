@@ -88,7 +88,7 @@ If set to `hidden`, then the item will only show the recepient with the generic 
 If set to `nothing`, then no information about the item will be given at all.
 
 > **Note:**
-> For information on setting up custom sprites and descriptions, see [here](./Custom).
+> For information on setting up custom sprites and descriptions, see [here](./Custom.md#item-sprites-and-descriptions).
 
 # Milla Shop Price
 
