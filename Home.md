@@ -56,7 +56,7 @@ The shop menu is only modified to lock out access to either of the two shops dep
 
 The shops behave in a similar fashion to their vanilla selves, barring the different prices (see [here](./YAML#milla-shop-price) and [here](./YAML.md#vinyl-shop-price])), unlock requirements and a cosmetic edit where purchased items are not moved to the end of the list.
 
-## Jukebox.
+## Jukebox
 ![](./imgs/jukebox.png)
 *The Jukebox, playing Captain Kalaw's boss theme.*
 
