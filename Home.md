@@ -49,12 +49,12 @@ There are three ways a map tile can be locked. These are (in order of priority):
 ![](./imgs/shopmenu_nomilla.png)
 *The Shop menu, with Milla's shop disabled in the YAML options.*
 
-The shop menu is only modified to lock out access to either of the two shops depending on the YAML options (see [here](./YAML#milla-shop) and [here](./YAML.md#vinyl-shop)). If Milla's shop is disabled then the `Buy Items` and `Gold Gem Exchange` options will be locked out, where as the Vinyl shop option being disabled will lock out the `Buy Music` option.
+The shop menu is only modified to lock out access to either of the two shops depending on the YAML options (see [here](./YAML#milla-shop) and [here](./YAML#vinyl-shop)). If Milla's shop is disabled then the `Buy Items` and `Gold Gem Exchange` options will be locked out, where as the Vinyl shop option being disabled will lock out the `Buy Music` option.
 
 ![](./imgs/shop_vinyl.png)
 *The Vinyl shop.*
 
-The shops behave in a similar fashion to their vanilla selves, barring the different prices (see [here](./YAML#milla-shop-price) and [here](./YAML.md#vinyl-shop-price])), unlock requirements and a cosmetic edit where purchased items are not moved to the end of the list.
+The shops behave in a similar fashion to their vanilla selves, barring the different prices (see [here](./YAML#milla-shop-price) and [here](./YAML#vinyl-shop-price])), unlock requirements and a cosmetic edit where purchased items are not moved to the end of the list.
 
 ## Jukebox
 ![](./imgs/jukebox.png)

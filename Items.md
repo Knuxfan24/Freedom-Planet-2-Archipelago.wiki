@@ -36,7 +36,7 @@ Unlocks the game's various chapters. Depending on the value of the `Chapters` op
 
 # Extra Slots
 
-The two items listed here required the `Extra Items` option in the player YAML to be enabled (see [here](./YAML.md#extra-items)).
+The two items listed here required the `Extra Items` option in the player YAML to be enabled (see [here](./YAML#extra-items)).
 
 ## Extra Item Slot
 
