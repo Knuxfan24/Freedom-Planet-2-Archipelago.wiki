@@ -142,6 +142,9 @@ Determines whether RingLink should be used. If enabled, then any Crystal Shards 
 
 If a ring loss comes in, then the player will take a point of damage.
 
+> **Note:**
+> RingLink tends to cause minor hitches upon collecting Crystal Shards depending on the latency to the server.
+
 ---
 
 > **Note:**
