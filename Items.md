@@ -14,18 +14,6 @@ Generic collectible required to unlock Weapon's Core. 21 Time Capsules are prese
 
 Generic collectible required to unlock challenges in the Battlesphere. 18 Battlesphere Keys are present in the item pool, with each one unlocking a challenge in order.
 
-# Extra Slots
-
-The two items listed here required the `Extra Items` option in the player YAML to be enabled (see [here](./YAML.md#extra-items)).
-
-## Extra Item Slot
-
-Allows an extra Brave Stone to be equipped. Two copies of this item exist, allowing the player to equip up to Four Brave Stones.
-
-## Extra Potion Slot
-
-Allows a few extra Potions to be equipped. Two copies of this item exist, allowing the player to equip a maximum of Ten Potions.
-
 ## Chapters
 
 Unlocks the game's various chapters. Depending on the value of the `Chapters` option in the player YAML, there will either be 8 `Progressive Chapter` items, which unlock the stage sets in a fixed order, or 8 unique items for each individual chapter, those being:
@@ -45,6 +33,18 @@ Unlocks the game's various chapters. Depending on the value of the `Chapters` op
 - Echoes of the Dragon War
 
 - Bakunawa
+
+# Extra Slots
+
+The two items listed here required the `Extra Items` option in the player YAML to be enabled (see [here](./YAML.md#extra-items)).
+
+## Extra Item Slot
+
+Allows an extra Brave Stone to be equipped. Two copies of this item exist, allowing the player to equip up to Four Brave Stones.
+
+## Extra Potion Slot
+
+Allows a few extra Potions to be equipped. Two copies of this item exist, allowing the player to equip a maximum of Ten Potions.
 
 # Potions
 
