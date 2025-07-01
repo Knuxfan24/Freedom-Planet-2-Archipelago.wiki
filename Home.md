@@ -2,7 +2,7 @@ A wiki to document the behaviour of the mod, as well as how it interacts with th
 
 # Goal
 
-The goal in a Freedom Planet 2 Archipelago run is to collect enough Star Cards and Time Capsules to unlock Weapon's Core (which in itself also requires access to the Bakunawa stage set).
+The goal in a Freedom Planet 2 Archipelago run is to collect enough Star Cards and Time Capsules (32 and 13 respectively) to unlock Weapon's Core. In addition, access to the Bakunawa stage set must be obtained through Chapter unlocks.
 
 # Differences from the Base Game
 

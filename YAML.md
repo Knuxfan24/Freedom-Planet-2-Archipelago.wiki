@@ -19,6 +19,9 @@ Determines whether or not the 82 Chest Locations are added to the location pool.
 
 # Chest Tracers
 
+![](./imgs/chest_tracer.png)
+*An example of the Chest Tracer in Shenlin Park.*
+
 Determines whether or not Chest Tracer arrows should be enabled, pointing to each chest in a stage (pressing Select (after unbinding it from the pause function) or F9 will show or hide the arrows).
 
 # Chest Tracer Items
@@ -43,6 +46,9 @@ If either the `perstage` or `global` option is selected, then the generation log
 
 # Chest Tracer Strict
 
+![](./imgs/chest_lock.png)
+*An example of the Strict Chest Tracer in Dragon Valley.*
+
 If this option is enabled, then all the chests within a stage will be completely locked until its approriate Chest Tracer is acquired, preventing out of logic chest checks.
 
 > **Note:**
@@ -57,6 +63,9 @@ Determines whether or not Milla's shop can be accessed from the map. This adds 3
 Determines whether or not the Vinyl shop can be accessed from the map. This adds 60 locations to the multiworld, with an extra Star Card required for each successive pair.
 
 # Shop Information
+
+![](./imgs/shop_noinfo.png)
+*An example of the Shop Information set to `hidden`.*
 
 **Options:**
 
@@ -96,6 +105,10 @@ Enables the 72 Enemy Sanity locations. This option makes it so that killing an e
 # Bosses
 
 Enables the 44 Boss Sanity locations. This option makes it so that killing a boss type for the first time will send out a location check.
+
+# Extra Items
+
+Add two `Extra Item Slot` and two `Extra Potion Slot` items into the item pool, which expand their respective category's equip count (see [here](./Items.md#extra-item-slot) and [here](./Items.md#extra-potion-slot)).
 
 # Trap Stones
 
