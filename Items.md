@@ -164,6 +164,10 @@ Spawns eight Macer spike balls from the edges of the screen (four on each side) 
 
 Drops the game's internal resolution to 25%, resulting in a heavy pixellation for 30 seconds.
 
+## Rail Trap
+
+Turns every solid surface in the stage into a grind rail.
+
 # Filler Items
 
 Basic items that are only used to fill up the item pool.
