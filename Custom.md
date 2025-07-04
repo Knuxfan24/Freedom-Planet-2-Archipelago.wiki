@@ -63,6 +63,6 @@ Then we simply place a PNG file (ideally one that is 230x230 pixels large) into 
 # Item Sounds
 
 ![](./imgs/custom_sounds.png)
-*The custom sounds folder, with files for them `Items To Bombs`, `Mirror Trap` and `Spike Ball Trap` items.*
+*The custom sounds folder, with files for the `Items To Bombs`, `Mirror Trap` and `Spike Ball Trap` items.*
 
 In addition to the sound of the message label, a custom sound can be made to play for each type of item received. To set this up, create a `Sounds` directory within the `mod_overrides\Archipelago` directory, then place WAV files with the name of the item into this directory. The names of the files are case insensitive.
