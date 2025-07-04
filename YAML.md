@@ -88,7 +88,7 @@ If set to `hidden`, then the item will only show the recepient with the generic 
 If set to `nothing`, then no information about the item will be given at all.
 
 > **Note:**
-> For information on setting up custom sprites and descriptions, see [here](./Custom.md#item-sprites-and-descriptions).
+> For information on setting up custom sprites and descriptions, see [here](./Custom#item-sprites-and-descriptions).
 
 # Milla Shop Price
 
@@ -108,7 +108,7 @@ Enables the 44 Boss Sanity locations. This option makes it so that killing a bos
 
 # Extra Items
 
-Add two `Extra Item Slot` and two `Extra Potion Slot` items into the item pool, which expand their respective category's equip count (see [here](./Items.md#extra-item-slot) and [here](./Items.md#extra-potion-slot)).
+Add two `Extra Item Slot` and two `Extra Potion Slot` items into the item pool, which expand their respective category's equip count (see [here](./Items#extra-item-slot) and [here](./Items#extra-potion-slot)).
 
 # Trap Stones
 

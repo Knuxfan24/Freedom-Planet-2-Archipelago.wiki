@@ -19,19 +19,12 @@ Generic collectible required to unlock challenges in the Battlesphere. 18 Battle
 Unlocks the game's various chapters. Depending on the value of the `Chapters` option in the player YAML, there will either be 8 `Progressive Chapter` items, which unlock the stage sets in a fixed order, or 8 unique items for each individual chapter, those being:
 
 - Mystery of the Frozen North
-
 - Sky Pirate Panic
-
 - Enter the Battlesphere
-
 - Globe Opera
-
 - Justice in the Sky Paradise
-
 - Robot Wars! Snake VS Tarsier
-
 - Echoes of the Dragon War
-
 - Bakunawa
 
 # Extra Slots
@@ -51,19 +44,12 @@ Allows a few extra Potions to be equipped. Two copies of this item exist, allowi
 The potions that are avaliable from Milla's shop in the base game are present in the item pool. The 8 potions are:
 
 - Potion - Extra Stock
-
 - Potion - Strong Revivals
-
 - Potion - Cheaper Stocks
-
 - Potion - Healing Strike
-
 - Potion - Attack Up
-
 - Potion - Strong Shields
-
 - Potion - Accelerator
-
 - Potion - Super Feather*
 
 **The Super Feather potion is classed as a Progression item instead of a Useful item, as some chests require it when playing as certain characters.*
@@ -73,49 +59,27 @@ The potions that are avaliable from Milla's shop in the base game are present in
 The various Brave Stones that can be acquired from stages and shops in the base game are also present in the item pool. The 23 Brave Stones are:
 
 - Element Burst
-
 - Max Life Up
-
 - Crystals to Petals
-
 - Powerup Start
-
 - Shadow Guard
-
 - Payback Ring
-
 - Wood Charm
-
 - Earth Charm
-
 - Water Charm
-
 - Fire Charm
-
 - Metal Charm
-
 - No Stocks*
-
 - Expensive Stocks*
-
 - Double Damage*
-
 - No Revivals*
-
 - No Guarding*
-
 - No Petals*
-
 - Time Limit*
-
 - Items To Bombs*
-
 - Life Oscillation*
-
 - One Hit KO*
-
 - Petal Armor
-
 - Rainbow Charm
 
 **These Brave Stones are classed as Trap items, allowing the `filler_traps` option to create duplicates of them in the item pool. In addition, enabling the `trap_stones` option will cause any of these Brave Stones to be automatically activated if received while in a stage.*

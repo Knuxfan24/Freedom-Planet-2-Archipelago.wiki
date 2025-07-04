@@ -39,9 +39,7 @@ If the map tile for The Battlesphere is unlocked and highlighted, then another c
 There are three ways a map tile can be locked. These are (in order of priority):
 
 - A Star Card requirement, which will display the collected amount of Star Cards and how many are required on the tile.
-
 - A Time Capsule requirement,  which will display the collected amount of Time Capsules and how many are required on the tile.
-
 - A Chapter requirement, which will simply display the word "Chapter" on the lock panel.
 
 ## Shop
