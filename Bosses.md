@@ -39,7 +39,7 @@ Found in:
 
 Found in:
 
-- Globe Opera 1
+- Globe Opera 2
 
 # Beast Three
 ![](./imgs/bosses/beast_three.png)
