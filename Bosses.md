@@ -1,12 +1,10 @@
 A list of the boss types used if Boss Sanity is turned on, as well as the stages they appear in.
 
-> **TODO:**
-> List which Battlesphere Challenges bosses appear in.
-
 # Acrabelle
 ![](./imgs/bosses/acrabelle.png)
 
 Found in:
+- Battlebot Revenge (Battlesphere)
 
 # Askal
 ![](./imgs/bosses/askal.png)
@@ -69,6 +67,7 @@ Found in:
 
 Found in:
 
+- Hero Battle Royale (Battlesphere)
 - Palace Courtyard*
 
 **Can't be attacked by the player and has to be KO'd by Merga instead*
@@ -102,6 +101,7 @@ Found in:
 Found in:
 
 - Avian Museum
+- Mondo Condo (Battlesphere)
 - Lightning Tower
 
 # Duality
@@ -134,6 +134,7 @@ Found in:
 Found in:
 
 - Zao Land
+- Mecha Madness (Battlesphere)
 - Bakunawa Rush
 
 # Hundred Drillion
@@ -149,17 +150,21 @@ Found in:
 Found in:
 
 - Avian Museum
+- Mecha Madness (Battlesphere)
+- Bubble Battle (Battlesphere)
 
 # Lemon Bread
 ![](./imgs/bosses/lemon_bread.png)
 
 Found in:
+- Blast from the Past (Battlesphere)
 
 # Lilac
 ![](./imgs/bosses/lilac.png)
 
 Found in:
 
+- Hero Battle Royale (Battlesphere)
 - Palace Courtyard*
 
 **Can't be attacked by the player and has to be KO'd by Merga instead*
@@ -212,15 +217,28 @@ Found in:
 
 Found in:
 
+- Hero Battle Royale (Battlesphere)
 - Palace Courtyard*
 
 **Can't be attacked by the player and has to be KO'd by Merga instead*
+
+# Monster Cube
+![](./imgs/bosses/monster_cube.png)
+
+Found in:
+
+- Robot Graveyard
+- Galactic Rumble (Battlesphere)
+- Mecha Madness (Battlesphere)
+- Zulon Jungle
+- Nalao Lake
 
 # Neera
 ![](./imgs/bosses/neera.png)
 
 Found in:
 
+- Hero Battle Royale (Battlesphere)
 - Palace Courtyard*
 
 **Can't be attacked by the player and has to be KO'd by Merga instead*
@@ -246,6 +264,7 @@ Found in:
 Found in:
 
 - Tiger Falls
+- Mecha Madness (Battlesphere)
 - Gravity Bubble
 - Clockwork Arboretum
 
@@ -277,6 +296,7 @@ Found in:
 Found in:
 
 - Shade Armory
+- Galactic Rumble (Battlesphere)
 
 # Titan Armor
 ![](./imgs/bosses/titan_armor.png)
@@ -292,6 +312,7 @@ Found in:
 Found in:
 
 - Shenlin Park
+- Birds of Prey (Battlesphere)
 - Bakunawa Rush
 
 # Trigger Lancer
@@ -300,6 +321,8 @@ Found in:
 Found in:
 
 - Airship Sigwada
+- Birds of Prey (Battlesphere)
+- Mecha Madness (Battlesphere)
 
 # Tunnel Driver
 ![](./imgs/bosses/tunnel_driver.png)
@@ -313,6 +336,7 @@ Found in:
 
 Found in:
 
+- Blast from the Past (Battlesphere)
 - Sky Bridge
 - Clockwork Arboretum
 

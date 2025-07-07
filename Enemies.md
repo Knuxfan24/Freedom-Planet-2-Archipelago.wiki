@@ -1,7 +1,7 @@
-A list of the enemy types used if Enemy Sanity is turned on, as well as the stages they appear in. Enemies found in Weapon's Core don't have that stage listed, as logic will never expect an Enemy Sanity check to come from it.
+A list of the enemy types used if Enemy Sanity is turned on, as well as the stages they appear in.
 
-> **TODO:**
-> List which Battlesphere Challenges enemies appear in.
+> **Note:**
+> Enemies found in Weapon's Core don't have that stage listed, as logic will never expect an Enemy Sanity check to come from it.
 
 # Aqua Trooper
 ![](./imgs/enemies/aqua_trooper.png)
@@ -42,6 +42,8 @@ Found in:
 Found in:
 
 - Avian Museum
+- Vanishing Maze (Battlesphere)
+- Mondo Condo (Battlesphere)
 - Globe Opera 1
 
 # Bonecrawler
@@ -49,6 +51,7 @@ Found in:
 
 Found in:
 
+- Blast from the Past (Battlesphere)
 - Ancestral Forge
 - Clockwork Arboretum
 
@@ -57,6 +60,7 @@ Found in:
 
 Found in:
 
+- Blast from the Past (Battlesphere)
 - Ancestral Forge
 
 # Boom Beth
@@ -64,6 +68,7 @@ Found in:
 
 Found in:
 
+- Mecha Madness (Battlesphere)
 - Globe Opera 1
 - Globe Opera 2
 - Lightning Tower
@@ -74,6 +79,8 @@ Found in:
 Found in:
 
 - Phoenix Highway
+- Mach Speed Melee (Battlesphere)
+- Mecha Madness (Battlesphere)
 - Gravity Bubble
 
 # Burro
@@ -90,10 +97,11 @@ Found in:
 Found in:
 
 - Avian Museum
-- Clockwork Arboretum
+- Mondo Condo (Battlesphere)
 - Globe Opera 1
 - Globe Opera 2
 - Gravity Bubble
+- Clockwork Arboretum
 
 # Cow Horn
 ![](./imgs/enemies/cow_horn.png)
@@ -108,6 +116,7 @@ Found in:
 Found in:
 
 - Phoenix Highway
+- Bubble Battle (Battlesphere)
 - Globe Opera 1
 - Clockwork Arboretum
 
@@ -148,6 +157,8 @@ Found in:
 Found in:
 
 - Dragon Valley
+- Mach Speed Melee (Battlesphere)
+- Mecha Madness (Battlesphere)
 - Zulon Jungle
 
 # Drake Fly (Corrupted)
@@ -162,6 +173,7 @@ Found in:
 
 Found in:
 
+- Mecha Madness (Battlesphere)
 - Palace Courtyard
 - Sky Bridge
 - Zulon Jungle*
@@ -192,6 +204,7 @@ Found in:
 Found in:
 
 - Avian Museum
+- Vanishing Maze (Battlesphere)
 - Zulon Jungle
 
 # Flamingo (Corrupted)
@@ -207,8 +220,12 @@ Found in:
 Found in:
 
 - Airship Sigwada
+- Stop and Go (Battlesphere)
+- Mecha Madness (Battlesphere)
+- Blast from the Past (Battlesphere)*
 - Globe Opera 2
 - Clockwork Arboretum
+**Invincible*
 
 # Flash Mouth (Corrupted)
 ![](./imgs/enemies/flash_mouth_(corrupted).png)
@@ -224,6 +241,8 @@ Found in:
 Found in:
 
 - Zao Land
+- Flip Fire Gauntlet (Battlesphere)
+- Mondo Condo (Battlesphere)
 - Globe Opera 2
 - Sky Bridge
 
@@ -233,12 +252,18 @@ Found in:
 Found in:
 
 - Zao Land
+- Flip Fire Gauntlet (Battlesphere)
 - Gravity Bubble
 
 # Gat Hog
 ![](./imgs/enemies/gat_hog.png)
 
 Found in:
+- Beginner's Gauntlet (Battlesphere)
+- Battlebot Battle Royale (Battlesphere)
+- Army of One (Battlesphere)
+- Mondo Condo (Battlesphere)
+- Battlebot Revenge (Battlesphere)
 
 # Girder
 ![](./imgs/enemies/girder.png)
@@ -247,12 +272,19 @@ Found in:
 
 - Airship Sigwada
 - Phoenix Highway
+- Flip Fire Gauntlet (Battlesphere)
 - Globe Opera 1
 
 # Hellpo
 ![](./imgs/enemies/hellpo.png)
 
 Found in:
+- Beginner's Gauntlet (Battlesphere)
+- Battlebot Battle Royale (Battlesphere)
+- Army of One (Battlesphere)
+- Mondo Condo (Battlesphere)
+- Battlebot Revenge (Battlesphere)
+- Mecha Madness (Battlesphere)
 
 # Hijacked Police Car
 ![](./imgs/enemies/hijacked_police_car.png)
@@ -275,6 +307,7 @@ Found in:
 
 Found in:
 
+- Bubble Battle (Battlesphere)
 - Ancestral Forge
 - Clockwork Arboretum
 
@@ -284,6 +317,7 @@ Found in:
 Found in:
 
 - Shenlin Park
+- Mondo Condo (Battlesphere)
 - Globe Opera 2
 - Clockwork Arboretum
 
@@ -293,6 +327,9 @@ Found in:
 Found in:
 
 - Dragon Valley
+- Vanishing Maze (Battlesphere)
+- Mach Speed Melee (Battlesphere)
+- Mecha Madness (Battlesphere)
 - Clockwork Arboretum
 
 # Koi Cannon
@@ -309,6 +346,8 @@ Found in:
 Found in:
 
 - Dragon Valley
+- Mondo Condo (Battlesphere)
+- Mach Speed Melee (Battlesphere)
 - Ancestral Forge
 
 # Macer
@@ -317,6 +356,7 @@ Found in:
 Found in:
 
 - Avian Museum
+- Vanishing Maze (Battlesphere)
 - Globe Opera 1
 - Globe Opera 2
 
@@ -335,6 +375,7 @@ Found in:
 Found in:
 
 - Airship Sigwada
+- Mondo Condo (Battlesphere)
 - Globe Opera 2
 
 # Meteor Roller
@@ -343,6 +384,7 @@ Found in:
 Found in:
 
 - Shenlin Park
+- Flip Fire Gauntlet (Battlesphere)
 - Globe Opera 1
 
 # Peller
@@ -359,6 +401,10 @@ Found in:
 Found in:
 
 - Shenlin Park
+- Vanishing Maze (Battlesphere)
+- Mach Speed Melee (Battlesphere)
+- Mecha Madness (Battlesphere)
+- Bubble Battle (Battlesphere)
 - Globe Opera 2
 - Inversion Dynamo
 
@@ -374,6 +420,11 @@ Found in:
 
 Found in:
 
+- Beginner's Gauntlet (Battlesphere)
+- Battlebot Battle Royale (Battlesphere)
+- Army of One (Battlesphere)
+- Battlebot Revenge (Battlesphere)
+- Bubble Battle (Battlesphere)
 - Globe Opera 2
 
 # Prawn
@@ -381,6 +432,7 @@ Found in:
 
 Found in:
 
+- Blast from the Past (Battlesphere)
 - Ancestral Forge
 
 # Prawn To Be Wild
@@ -410,6 +462,7 @@ Found in:
 Found in:
 
 - Shade Armory
+- Galactic Rumble (Battlesphere)
 - Zulon Jungle
 - Inversion Dynamo
 
@@ -418,6 +471,10 @@ Found in:
 
 Found in:
 
+- Beginner's Gauntlet (Battlesphere)
+- Battlebot Battle Royale (Battlesphere)
+- Army of One (Battlesphere)
+- Battlebot Revenge (Battlesphere)
 - Tidal Gate
 
 # Sentinel
@@ -425,6 +482,7 @@ Found in:
 
 Found in:
 
+- Bubble Battle (Battlesphere)
 - Ancestral Forge
 - Bakunawa Rush
 - Clockwork Arboretum
@@ -453,6 +511,7 @@ Found in:
 - Dragon Valley
 - Robot Graveyard
 - Shade Armory
+- Mecha Madness (Battlesphere)
 - Inversion Dynamo
 
 # Spy Turretus (Corrupted)
@@ -468,6 +527,8 @@ Found in:
 Found in:
 
 - Phoenix Highway
+- Stop and Go (Battlesphere)
+- Mecha Madness (Battlesphere)
 - Globe Opera 2
 - Sky Bridge
 - Bakunawa Rush
@@ -478,6 +539,7 @@ Found in:
 Found in:
 
 - Shade Armory
+- Galactic Rumble (Battlesphere)
 - Zulon Jungle
 - Inversion Dynamo
 
@@ -494,6 +556,7 @@ Found in:
 Found in:
 
 - Robot Graveyard
+- Galactic Rumble (Battlesphere)
 - Inversion Dynamo
 
 # Torcher
@@ -518,6 +581,10 @@ Found in:
 Found in:
 
 - Zao Land
+- Battlebot Revenge (Battlesphere)*
+- Mach Speed Melee (Battlesphere)
+
+**Spawned by Acrabelle*
 
 # Traumagotcha
 ![](./imgs/enemies/traumagotcha.png)
@@ -525,6 +592,8 @@ Found in:
 Found in:
 
 - Shenlin Park
+- Vanishing Maze (Battlesphere)
+- Mach Speed Melee (Battlesphere)
 - Zulon Jungle
 - Bakunawa Rush
 - Inversion Dynamo
@@ -552,6 +621,8 @@ Found in:
 
 - Dragon Valley
 - Robot Graveyard
+- Battlebot Battle Royale (Battlesphere)
+- Army of One (Battlesphere)
 - Inversion Dynamo
 
 # Turretus (Corrupted)
@@ -583,4 +654,5 @@ Found in:
 
 - Robot Graveyard
 - Shade Armory
+- Galactic Rumble (Battlesphere)
 - Nalao Lake
