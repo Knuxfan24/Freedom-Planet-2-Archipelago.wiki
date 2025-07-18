@@ -271,7 +271,6 @@ Found in:
 Found in:
 
 - Airship Sigwada
-- Phoenix Highway
 - Flip Fire Gauntlet (Battlesphere)
 - Globe Opera 1
 

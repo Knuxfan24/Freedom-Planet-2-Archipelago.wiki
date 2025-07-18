@@ -313,7 +313,9 @@ Found in:
 
 - Shenlin Park
 - Birds of Prey (Battlesphere)
-- Bakunawa Rush
+- Bakunawa Rush*
+
+**This spawn is not in logic due to them seeming to be unkillable.* 
 
 # Trigger Lancer
 ![](./imgs/bosses/trigger_lancer.png)
