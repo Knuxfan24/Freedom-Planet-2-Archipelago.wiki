@@ -8,7 +8,9 @@ A list of the various options present within Freedom Planet 2's options YAML (ba
 
 - progressive (default)
 
-Determines how chapter unlocks are handled. If set to `individual`, then each of the game's eight chapters will be split into seperate items, whereas `progressive` will add eight Progressive Chapter items into the pool that unlocks them in a set order.
+- open
+
+Determines how chapter unlocks are handled. If set to `individual`, then each of the game's eight chapters will be split into seperate items, whereas `progressive` will add eight Progressive Chapter items into the pool that unlocks them in a set order. `Open` instead replaces the chapter unlocks with individual stage unlocks, while also removing their Star Card requirements.
 
 > **Note:**
 > For information on the items, see [here](./Items#chapters).

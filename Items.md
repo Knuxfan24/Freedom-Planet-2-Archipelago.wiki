@@ -27,6 +27,45 @@ Unlocks the game's various chapters. Depending on the value of the `Chapters` op
 - Echoes of the Dragon War
 - Bakunawa
 
+## Stages
+
+Unlocks the game's various stages. These are only used if the `Chapters` option is set to `open`, replacing the Chapter items seen above. Two of these (one stage and one boss) will be given as part of your starting item pool. The stage item names are:
+
+- Dragon Valley
+- Shenlin Park
+- Tiger Falls
+- Robot Graveyard
+- Shade Armory
+- Avian Museum
+- Airship Sigwada
+- Phoenix Highway
+- Zao Land
+- The Battlesphere
+- Globe Opera 1
+- Globe Opera 2
+- Palace Courtyard
+- Tidal Gate
+- Sky Bridge
+- Lightning Tower
+- Zulon Jungle
+- Nalao Lake
+- Ancestral Forge
+- Magma Starscape
+- Gravity Bubble
+- Bakunawa Chase
+- Bakunawa Rush
+- Clockwork Arboretum
+- Inversion Dynamo
+- Lunar Cannon
+
+And the boss item names are:
+
+- Snowfields
+- Auditorium
+- Diamond Point
+- Refinery Room
+- Merga
+
 # Extra Slots
 
 The two items listed here required the `Extra Items` option in the player YAML to be enabled (see [here](./YAML#extra-items)).
