@@ -147,6 +147,12 @@ If a ring loss comes in, then the player will take a point of damage.
 > **Note:**
 > RingLink tends to cause minor hitches upon collecting Crystal Shards depending on the latency to the server.
 
+# TrapLink
+
+Determines whether TrapLink should be used. If enabled, then traps received will be linked to other TrapLink players. Freedom Planet 2's own traps map 1:1, whereas other games (currently only Super Mario World, Sonic Adventure 2: Battle and Sonic Adventure DX) only have some of their traps map (others will do nothing).
+
+For the list of how other traps map into Freedom Planet 2, check [this section](https://github.com/Knuxfan24/Freedom-Planet-2-Archipelago/blob/master/SocketEvents.cs#L174) of the source code.
+
 ---
 
 > **Note:**
