@@ -114,7 +114,7 @@ Add two `Extra Item Slot` and two `Extra Potion Slot` items into the item pool, 
 
 # Trap Stones
 
-Causes the Brave Stones that are flagged as traps to be automatically activated if received while in a stage, making them more dangerous to receive depending on the circumstance.
+Causes the Brave Stones that are flagged as traps to be automatically activated if received while in a stage, making them more dangerous to receive depending on the circumstance. If this option is disabled then the Brave Stones will only appear once in the multiworld, whereas having it enabled will allow the generator to place them multiple times like any other trap.
 
 # Dangerous Time Limit
 
