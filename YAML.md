@@ -15,6 +15,14 @@ Determines how chapter unlocks are handled. If set to `individual`, then each of
 > **Note:**
 > For information on the items, see [here](./Items#chapters).
 
+# Filler Star Cards
+
+Whether or not extra Star Cards can be added to the item pool as Filler Items (although they still appear as Progression Items in the text client).
+
+# Filler Time Capsules
+
+Whether or not extra Time Capsules can be added to the item pool as Filler Items (although they still appear as Progression Items in the text client).
+
 # Chests
 
 Determines whether or not the 82 Chest Locations are added to the location pool.
@@ -120,6 +128,10 @@ Causes the Brave Stones that are flagged as traps to be automatically activated 
 
 Causes the Time Limit Brave Stone to kill the player should the timer run out, making the Time Limit more dangerous.
 
+# Trap Weights
+
+Options for each individual trap to vaguely try and weight how likely they are to appear (simply by adding extra enteries for them into the item table before generation).
+
 # Fast Weapon's Core
 
 Skips the actual stage part of Weapon's Core, placing the player straight into the Bakunawa Fusion boss arena.
@@ -144,16 +156,8 @@ Determines whether RingLink should be used. If enabled, then any Crystal Shards 
 
 If a ring loss comes in, then the player will take a point of damage.
 
-> **Note:**
-> RingLink tends to cause minor hitches upon collecting Crystal Shards depending on the latency to the server.
-
 # TrapLink
 
-Determines whether TrapLink should be used. If enabled, then traps received will be linked to other TrapLink players. Freedom Planet 2's own traps map 1:1, whereas other games (currently only Super Mario World, Sonic Adventure 2: Battle and Sonic Adventure DX) only have some of their traps map (others will do nothing).
+Determines whether TrapLink should be used. If enabled, then traps received will be linked to other TrapLink players.
 
-For the list of how other traps map into Freedom Planet 2, check [this section](https://github.com/Knuxfan24/Freedom-Planet-2-Archipelago/blob/master/SocketEvents.cs#L174) of the source code.
-
----
-
-> **Note:**
-> The template YAML from the Archipelago Launcher adds options for `individual_chapters`, `progressive_chapters` and `chest_tracer_global`. These are not intended to be present (being handled by other options in the YAML) and should be left alone.
+For a list of the supported traps, what they map to and how other games handle them (if they do), check the [official TrapLink spreadsheet](https://docs.google.com/spreadsheets/d/1yoNilAzT5pSU9c2hYK7f2wHAe9GiWDiHFZz8eMe1oeQ/edit?gid=811965759#gid=811965759).
