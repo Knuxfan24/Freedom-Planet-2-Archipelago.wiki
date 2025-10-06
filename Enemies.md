@@ -232,7 +232,6 @@ Found in:
 
 Found in:
 
-- Nalao Lake
 - Inversion Dynamo
 
 # Flying Saucer
