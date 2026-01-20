@@ -91,7 +91,7 @@ The potions that are avaliable from Milla's shop in the base game are present in
 - Potion - Accelerator
 - Potion - Super Feather*
 
-**The Super Feather potion is classed as a Progression item instead of a Useful item, as some chests require it when playing as certain characters.*
+**The Super Feather potion is classed as a Progression item instead of a Useful item, as some chests require it when playing as certain characters. If using [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker) these locations will be marked as "Glitched" if this potion is missing, as they are still mostly accessible.*
 
 # Brave Stones
 
@@ -170,6 +170,14 @@ Drops the game's internal resolution to 25%, resulting in a heavy pixellation fo
 ## Rail Trap
 
 Turns every solid surface in the stage into a grind rail.
+
+## Spam Trap
+
+Spawns a box with a humorous message in it that changes location on the screen, colour and contents a few times.
+
+## Syntax Jumpscare Trap
+
+Spawns a sprite of Syntax that takes up most of the screen and plays a voice line before vanishing again.
 
 # Filler Items
 

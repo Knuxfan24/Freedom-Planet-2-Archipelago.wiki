@@ -66,11 +66,27 @@ If this option is enabled, then all the chests within a stage will be completely
 
 # Milla Shop
 
-Determines whether or not Milla's shop can be accessed from the map. This adds 30 locations to the multiworld, with an extra Star Card required for each successive one.
+Determines whether or not Milla's shop can be accessed from the map. This adds extra locations (the amount being set in `milla_shop_amount`) to the multiworld, with Star Card costs up to 30.
 
 # Vinyl Shop
 
-Determines whether or not the Vinyl shop can be accessed from the map. This adds 60 locations to the multiworld, with an extra Star Card required for each successive pair.
+Determines whether or not the Vinyl shop can be accessed from the map. This adds extra locations (the amount being set in `vinyl_shop_amount`) to the multiworld, with Star Card costs up to 30.
+
+# Milla Shop Amount
+
+How many locations Milla's Shop will add to the multiworld. Defaults to 30.
+
+# Vinyl Shop Amount
+
+How many locations the Vinyl Shop will add to the multiworld. Defaults to 60.
+
+# Milla Shop Price
+
+Controls how many Gold Gems each item in Milla's shop costs. Defaults to 1.
+
+# Vinyl Shop Price
+
+Controls how many Crystal Shards each item in the Vinyl shop costs. Defaults to 100.
 
 # Shop Information
 
@@ -99,14 +115,6 @@ If set to `nothing`, then no information about the item will be given at all.
 
 > **Note:**
 > For information on setting up custom sprites and descriptions, see [here](./Custom#item-sprites-and-descriptions).
-
-# Milla Shop Price
-
-Controls how many Gold Gems each item in Milla's shop costs. Defaults to 1.
-
-# Vinyl Shop Price
-
-Controls how many Crystal Shards each item in the Vinyl shop costs. Defaults to 300.
 
 # Enemies
 
