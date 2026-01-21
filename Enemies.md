@@ -356,7 +356,6 @@ Found in:
 
 - Avian Museum
 - Vanishing Maze (Battlesphere)
-- Globe Opera 1
 - Globe Opera 2
 
 # Manpowa
