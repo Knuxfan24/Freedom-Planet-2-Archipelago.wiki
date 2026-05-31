@@ -68,53 +68,25 @@ If this option is enabled, then all the chests within a stage will be completely
 
 Determines whether or not Milla's shop can be accessed from the map. This adds extra locations (the amount being set in `milla_shop_amount`) to the multiworld, with Star Card costs up to 30.
 
-# Vinyl Shop
-
-Determines whether or not the Vinyl shop can be accessed from the map. This adds extra locations (the amount being set in `vinyl_shop_amount`) to the multiworld, with Star Card costs up to 30.
-
 # Milla Shop Amount
 
 How many locations Milla's Shop will add to the multiworld. Defaults to 30.
-
-# Vinyl Shop Amount
-
-How many locations the Vinyl Shop will add to the multiworld. Defaults to 60.
 
 # Milla Shop Price
 
 Controls how many Gold Gems each item in Milla's shop costs. Defaults to 1.
 
+# Vinyl Shop
+
+Determines whether or not the Vinyl shop can be accessed from the map. This adds extra locations (the amount being set in `vinyl_shop_amount`) to the multiworld, with Star Card costs up to 30.
+
+# Vinyl Shop Amount
+
+How many locations the Vinyl Shop will add to the multiworld. Defaults to 60.
+
 # Vinyl Shop Price
 
 Controls how many Crystal Shards each item in the Vinyl shop costs. Defaults to 100.
-
-# Shop Information
-
-![](./imgs/shop_noinfo.png)
-*An example of the Shop Information set to `hidden`.*
-
-**Options:**
-
-- full (default)
-
-- flags
-
-- hidden
-
-- nothing
-
-Controls how much information should be shown about an item in the shops, Battlesphere challenge list and end of stage pickup.
-
-If set to `full`, then the item's name and whether its a progressive or trap item will be displayed. In addition, if a custom sprite for the item is given, then it will be shown (the shop will also show custom descriptions if they are present too).
-
-If set to `flags`, then the item will only show the recepient and whether its a progressive or trap item. Any custom sprite or description will be ignored, instead displaying a version of the generic Archipelago logo depending on its flags. 
-
-If set to `hidden`, then the item will only show the recepient with the generic Archipelago logo.
-
-If set to `nothing`, then no information about the item will be given at all.
-
-> **Note:**
-> For information on setting up custom sprites and descriptions, see [here](./Custom#item-sprites-and-descriptions).
 
 # Enemies
 
@@ -123,6 +95,32 @@ Enables the 72 Enemy Sanity locations. This option makes it so that killing an e
 # Bosses
 
 Enables the 44 Boss Sanity locations. This option makes it so that killing a boss type for the first time will send out a location check.
+
+# Item Box Sanity
+
+Enables the Item Box Sanity locations.
+
+> **Note:**
+> This option does nothing if at least one of the following four options are not enabled.
+
+> **Note:**
+> In its current state, Item Box Sanity's logic is slightly questionable and may produce unreasonable results.
+
+# Item Box Sanity (Crystals)
+
+Enables the Crystal Shard Boxes for Item Box Sanity.
+
+# Item Box Sanity (Petals)
+
+Enables the Life Petal Boxes for Item Box Sanity.
+
+# Item Box Sanity (Shields)
+
+Enables the Shield Boxes for Item Box Sanity.
+
+# Item Box Sanity (Gold Gem)
+
+Enables the Gold Gem Boxes for Item Box Sanity.
 
 # Extra Items
 
@@ -169,3 +167,9 @@ If a ring loss comes in, then the player will take a point of damage.
 Determines whether TrapLink should be used. If enabled, then traps received will be linked to other TrapLink players.
 
 For a list of the supported traps, what they map to and how other games handle them (if they do), check the [official TrapLink spreadsheet](https://docs.google.com/spreadsheets/d/1yoNilAzT5pSU9c2hYK7f2wHAe9GiWDiHFZz8eMe1oeQ/edit?gid=811965759#gid=811965759).
+
+# DamageLink
+
+Determines whether DamageLink should be used. If enabled, then damage will shared between Freedom Planet 2 and other games, with 10 DamageLink points equating to one life petal on the player HUD.
+
+For a list of other games that use TrapLink and how they handle damage, check the [official DamageLink spreadsheet](https://docs.google.com/spreadsheets/d/1l4A6HMDbV1DxgNopf_vq8xL8gdJ0M3we8gleBT3e7nM/edit?gid=0#gid=0)

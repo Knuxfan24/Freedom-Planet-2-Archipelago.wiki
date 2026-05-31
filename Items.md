@@ -91,7 +91,7 @@ The potions that are avaliable from Milla's shop in the base game are present in
 - Potion - Accelerator
 - Potion - Super Feather*
 
-**The Super Feather potion is classed as a Progression item instead of a Useful item, as some chests require it when playing as certain characters. If using [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker) these locations will be marked as "Glitched" if this potion is missing, as they are still mostly accessible.*
+**The Super Feather potion is classed as a Progression item instead of a Useful item, as some chests and item boxes require it when playing as certain characters. If using [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker) these locations will be marked as "Glitched" if this potion is missing, as they are still mostly accessible.*
 
 # Brave Stones
 
@@ -145,7 +145,7 @@ Spawns one of Acrabelle's pies on the player.
 
 ## Spring Trap
 
-Spawns a horizontal, orange spring in front of the player, pointing in the opposite direction of them.
+Spawns a diagonal, orange spring on top of the player, pointing in the opposite direction of them.
 
 ## PowerPoint Trap
 
@@ -178,6 +178,14 @@ Spawns a box with a humorous message in it that changes location on the screen, 
 ## Syntax Jumpscare Trap
 
 Spawns a sprite of Syntax that takes up most of the screen and plays a voice line before vanishing again.
+
+## Trivia Trap
+
+Forces the player to answer a life or death trivia question. For information on setting up the database of questions used by this, check the [Trivia Trap page](./Trivia-Trap.md).
+
+## Mach Speed Trap
+
+Doubles the game's delta time for 15 seconds, causing the game to run at double speed.
 
 # Filler Items
 
