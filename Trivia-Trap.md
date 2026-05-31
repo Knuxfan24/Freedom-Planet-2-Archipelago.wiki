@@ -1,0 +1,5 @@
+Unlike other trap items, the Trivia Trap requires a bit of user setup. Namely, providing the question files themselves. These files are structured in the same way as the [DKC2 Trivia Database](https://github.com/TheLX5/DKC2-Trivia), with the intent of using those same questions as a basis.
+
+To include the questions from that repository, click on the blue `Code` button and click `Download Zip`. Open the downloaded archive and navigate to the `DKC2-Trivia-master\data` path. From there, extract the `trivia` and `automated_trivia` folders to the Trivia folder in Freedom Planet 2's Archipelago mod_overrides folder (likely `C:\Program Files\Steam\steamapps\common\Freedom Planet 2\mod_overrides\Archipelago\Trivia`). Any .txt file in the Trivia folder will be loaded by the game on boot.
+
+If no trivia files are found, then the Trivia Trap will instead replace itself with a different random trap upon activation.
