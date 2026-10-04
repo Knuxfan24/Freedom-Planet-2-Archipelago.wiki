@@ -4,11 +4,15 @@ A list of the various items that Freedom Planet 2 adds to a multiworld.
 
 ## Star Card
 
-Generic collectible that function like Emblems in Sonic Adventure 2 Battle and Power Stars in Super Mario 64. 48 Star Cards are present in the item pool, with 32 required for completion. Stages and shop options are also gated by Star Card requirements, with stages in Globe Opera, Justice in the Sky Paradise, Robot Wars and Echoes of the Dragon Wars requring 11 Star Cards, while the Bakunawa stages require 23 (except for Weapon's Core, which requires all 32). In Milla's shop, each item slot requires a Star Card, while the Vinyl shop requires a Star Card per every two slots.
+Generic collectible that function like Emblems in Sonic Adventure 2 Battle and Power Stars in Super Mario 64. There is always at least 32 Star Cards in the item pool, with two options to add more, those being the `Extra Star Cards` (which forces between 0 or 64 extra Progression flagged Star Cards into the item pool) and `Filler Star Cards` (which allows Star Cards to also appear as filler items) options. 32 are enforced as the goal stage will always require that many Star Cards to unlock.
+
+If the `Chapters` option is set to Individual or Progressive and the `Star Locks` option is enabled, then Star Cards will also gate stages from Globe Opera onwards, requiring 11 Star Cards to unlock while the Bakunawa stages require 23.
+
+Star Cards also gate Shop locations, fully unlocking the shop requires 30, with the amount of items that each card unlocks being determined by the amount of locations in each.
 
 ## Time Capsule
 
-Generic collectible required to unlock Weapon's Core. 21 Time Capsules are present in the item pool, with 13 required for completion.
+Generic collectible that are added to the item pool if the `Goal` option is set to Weapon's Core, with 13 being required to unlock it in addition to 32 Star Cards. If included, there are always at least 13 Time Capsules in the item pool, with two options to add more, those being the `Extra Time Capsules` (which forces between 0 or 32 extra Progression flagged Time Capsules into the item pool) and `Filler Time Capsules` (which allows Time Capsules to also appear as filler items) options.
 
 ## Battlesphere Key
 
@@ -64,7 +68,7 @@ And the boss item names are:
 - Auditorium
 - Diamond Point
 - Refinery Room
-- Merga
+- Merga (only included if Weapon's Core is the goal)
 
 # Extra Slots
 
@@ -80,7 +84,7 @@ Allows a few extra Potions to be equipped. Two copies of this item exist, allowi
 
 # Potions
 
-The potions that are avaliable from Milla's shop in the base game are present in the item pool. The 8 potions are:
+The potions that are avaliable from Milla's shop in the base game are present in the item pool. These are:
 
 - Potion - Extra Stock
 - Potion - Strong Revivals
@@ -90,12 +94,17 @@ The potions that are avaliable from Milla's shop in the base game are present in
 - Potion - Strong Shields
 - Potion - Accelerator
 - Potion - Super Feather*
+- Potion - Hover^
+- Potion - Energy^
+- Potion - Resonance^
 
-**The Super Feather potion is classed as a Progression item instead of a Useful item, as some chests and item boxes require it when playing as certain characters. If using [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker) these locations will be marked as "Glitched" if this potion is missing, as they are still mostly accessible.*
+**Classed as a Progression item instead of a Useful item, as some chests and item boxes require it when playing as certain characters. If using [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker) these locations will be marked as "Glitched" if this potion is missing, as they are still mostly accessible.*
+
+*^Requires the `Potion Seller Compatibility` option to be enabled.*
 
 # Brave Stones
 
-The various Brave Stones that can be acquired from stages and shops in the base game are also present in the item pool. The 23 Brave Stones are:
+The various Brave Stones that can be acquired from stages and shops in the base game are also present in the item pool. These are:
 
 - Element Burst
 - Max Life Up
@@ -120,8 +129,32 @@ The various Brave Stones that can be acquired from stages and shops in the base 
 - One Hit KO*
 - Petal Armor
 - Rainbow Charm
+- Angel Tear^
+- Turtle Godshell^
+- Tinker Glove^
+- Pheonix Tonic[sic]^
+- Warpstone^
+- Madstone^*
+- Guardian Charm^
+- Explosive Finale^*
+- Idol of Greed^*
+- Bomb Magnet^
+- Ninja Garb^
+- Ice Crown^
+- Invisibility Cloak^*
+- Gravity Boots^*
+- Magic Compass^
+- Step Booster#
 
-**These Brave Stones are classed as Trap items, allowing the `filler_traps` option to create duplicates of them in the item pool. In addition, enabling the `trap_stones` option will cause any of these Brave Stones to be automatically activated if received while in a stage.*
+**These Brave Stones are classed as Trap items, allowing the `filler_traps` option to create duplicates of them in the item pool, based on the `Trap Weights (Brave Stones)` option values. In addition, enabling the `trap_stones` option will cause any of these Brave Stones to be automatically activated if received while in a stage. These are also logically expected to be used for S-Ranks if they are included and the `S-Rank Brave Stones` option is enabled.*
+
+*^Requires the `Potion Seller Compatibility` option to be enabled.*
+
+*#Requires the `Lightning Mod Compatibility` option to be enabled.*
+
+# Chaos Emeralds
+
+If the `Sonic Mod Compatibility` option is enabled, then seven different Chaos Emerald items (those being Red, Blue, Yellow, Green, White, Cyan and Purple) will be added to the item pool. Having all seven of them will add the Chaos Emeralds item from the Sonic mod to the player's inventory, allowing them to use Super Forms.
 
 # Chest Tracers
 
@@ -186,6 +219,14 @@ Forces the player to answer a life or death trivia question. For information on 
 ## Mach Speed Trap
 
 Doubles the game's delta time for 15 seconds, causing the game to run at double speed.
+
+## Scott The Woz Trap
+
+Places a blue border around the edge of the screen for 30 seconds.
+
+## Wordle Trap
+
+Forces the player to guess a five letter word in six attempts or die.
 
 # Filler Items
 

@@ -2,7 +2,7 @@ A wiki to document the behaviour of the mod, as well as how it interacts with th
 
 # Goal
 
-The goal in a Freedom Planet 2 Archipelago run is to collect enough Star Cards and Time Capsules (32 and 13 respectively) to unlock Weapon's Core. In addition, access to the Bakunawa stage set must be obtained through Chapter unlocks.
+The goal in a Freedom Planet 2 Archipelago run is to either collect enough Star Cards and Time Capsules (32 and 13 respectively) to unlock and complete Weapon's Core or collect enough Star Cards to unlock and defeat Merga.
 
 # Differences from the Base Game
 
@@ -38,9 +38,9 @@ If the map tile for The Battlesphere is unlocked and highlighted, then another c
 
 There are three ways a map tile can be locked. These are (in order of priority):
 
-- A Star Card requirement, which will display the collected amount of Star Cards and how many are required on the tile.
-- A Time Capsule requirement,  which will display the collected amount of Time Capsules and how many are required on the tile.
-- A Chapter requirement, which will simply display the word "Chapter" on the lock panel.
+- A Star Card requirement, which will display the collected amount of Star Cards and how many are required on the tile. This requirement can be disabled.
+- A Time Capsule requirement,  which will display the collected amount of Time Capsules and how many are required on the tile. This only applies to Weapon's Core if using that goal option, else Time Capsules are not present in the world at all.
+- A Chapter requirement, which will simply display the word "Chapter" or "Access" (depending on the option used) on the lock panel.
 
 ## Shop
 
