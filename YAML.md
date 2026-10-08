@@ -2,6 +2,20 @@ A list of the various options present within Freedom Planet 2's options YAML (ba
 
 # General Options
 
+## Star Card Locks
+
+Whether or not Star Cards will lock stages if the `Chapters` option is set to `individual` or `progressive`.
+
+## Extra Items
+
+Add two `Extra Item Slot` and two `Extra Potion Slot` items into the item pool, which expand their respective category's equip count (see [here](./Items#extra-item-slot) and [here](./Items#extra-potion-slot)).
+
+## Fast Weapon's Core
+
+Skips the actual stage part of Weapon's Core, placing the player straight into the Bakunawa Fusion boss arena.
+
+# Goal Options
+
 ## Goal
 
 **Options:**
@@ -22,22 +36,18 @@ Determine what the goal of the game is. If set to `merga`, then Weapon's Core an
 
 - open
 
-Determines how chapter unlocks are handled. If set to `individual`, then each of the game's eight chapters will be split into seperate items, whereas `progressive` will add eight Progressive Chapter items into the pool that unlocks them in a set order. `Open` instead replaces the chapter unlocks with individual stage unlocks, while also removing their Star Card requirements.
+Determines how chapter unlocks are handled. If set to `individual`, then each of the game's eight chapters will be split into seperate items, whereas `progressive` will add eight Progressive Chapter items into the pool that unlocks them in a set order. `open` instead replaces the chapter unlocks with individual stage unlocks, while also removing their Star Card requirements.
 
 > **Note:**
 > For information on the items, see [here](./Items#chapters).
 
-## Star Card Locks
+## Valid Starting Stages
 
-Whether or not Star Cards will lock stages if the `Chapters` option is set to `individual` or `progressive`.
+Controls what stages can be chosen as the starting one if the Goal option is set to `open`.
 
-## Extra Items
+## Valid Starting Bosses
 
-Add two `Extra Item Slot` and two `Extra Potion Slot` items into the item pool, which expand their respective category's equip count (see [here](./Items#extra-item-slot) and [here](./Items#extra-potion-slot)).
-
-## Fast Weapon's Core
-
-Skips the actual stage part of Weapon's Core, placing the player straight into the Bakunawa Fusion boss arena.
+Controls what boss only stages can be chosen as the starting one if the Goal option is set to `open`.
 
 # Links
 
@@ -91,7 +101,7 @@ Whether or not extra Star Cards can be added to the item pool as Filler Items. U
 
 Whether or not extra Time Capsules can be added to the item pool as Filler Items. Unlike the Extra Time Capsules option, these ones can be removed to make space in a smaller generation and also be replaced with traps. This option will do nothing if the goal is set to `merga`.
 
-# Ranks
+# Rank Sanity Options
 
 ## Rainbow S-Rank
 
@@ -143,7 +153,7 @@ How many locations the Vinyl Shop will add to the multiworld. Defaults to 60.
 
 Controls how many Crystal Shards each item in the Vinyl shop costs. Defaults to 100.
 
-# Sanity Options
+# Object Sanity Options
 
 ## Chests
 
