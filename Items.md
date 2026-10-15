@@ -228,6 +228,10 @@ Places a blue border around the edge of the screen for 30 seconds.
 
 Forces the player to guess a five letter word in six attempts or die.
 
+## Flood Trap
+
+Fills the stage with water (up to the player's height at the time of receiving) for roughly a minute.
+
 # Filler Items
 
 Basic items that are only used to fill up the item pool.
