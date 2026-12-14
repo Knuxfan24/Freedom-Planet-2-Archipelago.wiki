@@ -42,6 +42,11 @@ There are three ways a map tile can be locked. These are (in order of priority):
 - A Time Capsule requirement,  which will display the collected amount of Time Capsules and how many are required on the tile. This only applies to Weapon's Core if using that goal option, else Time Capsules are not present in the world at all.
 - A Chapter requirement, which will simply display the word "Chapter" or "Access" (depending on the option used) on the lock panel.
 
+![](./imgs/tracker.png)
+*The tracker page for Airship Sigwada.*
+
+Each stage also has a tracker associated with it, accessible from the stage's selection menu. This shows the locations that the stage has within it (organised by category) and whether or not they've been checked.
+
 ## Shop
 
 ![](./imgs/shopmenu_nomilla.png)
