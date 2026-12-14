@@ -1,6 +1,6 @@
-A list of the various items that Freedom Planet 2 adds to a multiworld.
-
-# Key Items
+A list of the various items that Freedom Planet 2 can add to a multiworld, organised by various types.
+<details>
+<summary>Key Items</summary>
 
 ## Star Card
 
@@ -69,8 +69,10 @@ And the boss item names are:
 - Diamond Point
 - Refinery Room
 - Merga (only included if Weapon's Core is the goal)
+</details>
 
-# Extra Slots
+<details>
+<summary>Extra Slots</summary>
 
 The two items listed here required the `Extra Items` option in the player YAML to be enabled (see [here](./YAML#extra-items)).
 
@@ -81,8 +83,10 @@ Allows an extra Brave Stone to be equipped. Two copies of this item exist, allow
 ## Extra Potion Slot
 
 Allows a few extra Potions to be equipped. Two copies of this item exist, allowing the player to equip a maximum of Ten Potions.
+</details>
 
-# Potions
+<details>
+<summary>Potions</summary>
 
 The potions that are avaliable from Milla's shop in the base game are present in the item pool. These are:
 
@@ -101,8 +105,10 @@ The potions that are avaliable from Milla's shop in the base game are present in
 **Classed as a Progression item instead of a Useful item, as some chests and item boxes require it when playing as certain characters. If using [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker) these locations will be marked as "Glitched" if this potion is missing, as they are still mostly accessible.*
 
 *^Requires the `Potion Seller Compatibility` option to be enabled.*
+</details>
 
-# Brave Stones
+<details>
+<summary>Brave Stones</summary>
 
 The various Brave Stones that can be acquired from stages and shops in the base game are also present in the item pool. These are:
 
@@ -151,16 +157,22 @@ The various Brave Stones that can be acquired from stages and shops in the base 
 *^Requires the `Potion Seller Compatibility` option to be enabled.*
 
 *#Requires the `Lightning Mod Compatibility` option to be enabled.*
+</details>
 
-# Chaos Emeralds
+<details>
+<summary>Chaos Emeralds</summary>
 
 If the `Sonic Mod Compatibility` option is enabled, then seven different Chaos Emerald items (those being Red, Blue, Yellow, Green, White, Cyan and Purple) will be added to the item pool. Having all seven of them will add the Chaos Emeralds item from the Sonic mod to the player's inventory, allowing them to use Super Forms.
+</details>
 
-# Chest Tracers
+<details>
+<summary>Chest Tracers</summary>
 
 If the `chest_tracer_items` option is not set to `disabled`, then items for the Chest Tracer system will be added to the item pool. There can either be a single `Chest Tracer` item if the option is set to `global`, or one for every stage (barring a few boss only stages that don't contain any chests).
+</details>
 
-# Traps
+<details>
+<summary>Traps</summary>
 
 Trap items that are added to the pool if the `filler_traps` option is set, replacing any of the filler items listed below.
 
@@ -232,7 +244,13 @@ Forces the player to guess a five letter word in six attempts or die.
 
 Fills the stage with water (up to the player's height at the time of receiving) for roughly a minute.
 
-# Filler Items
+## DVD Screensaver Trap
+
+Spwans a DVD Logo which bounces around the screen to distract the player for roughly a minute.
+</details>
+
+<details>
+<summary>Filler Items</summary>
 
 Basic items that are only used to fill up the item pool.
 
@@ -281,3 +299,4 @@ Grants the player a Metal Shield.
 ## Powerup
 
 Grants the player their active character's unique Powerup.
+</details>

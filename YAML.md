@@ -1,6 +1,7 @@
 A list of the various options present within Freedom Planet 2's options YAML (barring the default Archipelago options).
 
-# General Options
+<details>
+<summary>General Options</summary>
 
 ## Star Card Locks
 
@@ -13,8 +14,10 @@ Add two `Extra Item Slot` and two `Extra Potion Slot` items into the item pool, 
 ## Fast Weapon's Core
 
 Skips the actual stage part of Weapon's Core, placing the player straight into the Bakunawa Fusion boss arena.
+</details>
 
-# Goal Options
+<details>
+<summary>Goal Options</summary>
 
 ## Goal
 
@@ -48,8 +51,10 @@ Controls what stages can be chosen as the starting one if the Goal option is set
 ## Valid Starting Bosses
 
 Controls what boss only stages can be chosen as the starting one if the Goal option is set to `open`.
+</details>
 
-# Links
+<details>
+<summary>Links</summary>
 
 ## DeathLink
 
@@ -83,7 +88,15 @@ Determines whether DamageLink should be used. If enabled, then damage will share
 
 For a list of other games that use TrapLink and how they handle damage, check the [official DamageLink spreadsheet](https://docs.google.com/spreadsheets/d/1l4A6HMDbV1DxgNopf_vq8xL8gdJ0M3we8gleBT3e7nM/edit?gid=0#gid=0)
 
-# Extra Progression Items
+## KnockbackLink
+
+Determines whether KnockbackLink should be used. If enabled, then any damage taken in Freedom Planet 2 will cause other KnockbackLink games to inherit the knockback received from the damage. Likewise, another game taking damage will send its knockback to Freedom Planet 2.
+
+For a list of other games that use KnockbackLink and how they handle knockback, check the [official KnockbackLink spreadsheet](https://docs.google.com/spreadsheets/d/1_NBaBtdlbai1WnKYkWm-KI8aKb6UcdvIQqRhJ3iB7OE/edit?gid=0#gid=0)
+</details>
+
+<details>
+<summary>Extra Progression Items</summary>
 
 ## Extra Star Cards
 
@@ -100,8 +113,10 @@ Whether or not extra Star Cards can be added to the item pool as Filler Items. U
 ## Filler Time Capsules
 
 Whether or not extra Time Capsules can be added to the item pool as Filler Items. Unlike the Extra Time Capsules option, these ones can be removed to make space in a smaller generation and also be replaced with traps. This option will do nothing if the goal is set to `merga`.
+</details>
 
-# Rank Sanity Options
+<details>
+<summary>Rank Sanity Options</summary>
 
 ## Rainbow S-Rank
 
@@ -118,8 +133,10 @@ Whether or not S-Ranks should require a Brave Stone to be acquired before they b
 ## A-Rank
 
 Whether or not getting at least an A-Rank in each stage is a location check.
+</details>
 
-# Shop Options
+<details>
+<summary>Shop Options</summary>
 
 ## Milla Shop
 
@@ -152,8 +169,10 @@ How many locations the Vinyl Shop will add to the multiworld. Defaults to 60.
 ## Vinyl Shop Price
 
 Controls how many Crystal Shards each item in the Vinyl shop costs. Defaults to 100.
+</details>
 
-# Object Sanity Options
+<details>
+<summary>Object Sanity Options</summary>
 
 ## Chests
 
@@ -184,9 +203,6 @@ Enables the Item Box Sanity locations.
 > **Note:**
 > This option does nothing if at least one of the following four options are not enabled.
 
-> **Note:**
-> In its current state, Item Box Sanity's logic is slightly questionable and may produce unreasonable results.
-
 ## Item Box Sanity (Crystals)
 
 Enables the Crystal Shard Boxes for Item Box Sanity.
@@ -202,8 +218,10 @@ Enables the Shield Boxes for Item Box Sanity.
 ## Item Box Sanity (Gold Gem)
 
 Enables the Gold Gem Boxes for Item Box Sanity.
+</details>
 
-# Chest Tracer Options
+<details>
+<summary>Chest Tracer Options</summary>
 
 ## Chest Tracers
 
@@ -228,8 +246,10 @@ If either the `perstage` or `global` option is selected, then the generation log
 
 > **Note:**
 > This option does nothing if Chest Tracers aren't enabled.
+</details>
 
-# Trap Options
+<details>
+<summary>Trap Options</summary>
 
 ## Filler Traps
 
@@ -248,11 +268,13 @@ Causes the Time Limit Brave Stone to kill the player should the timer run out, m
 Options for each individual trap to vaguely try and weight how likely they are to appear (simply by adding extra entries for them into the item table before generation). These are divided into the following categories:
 
 - Brave Stones (contains Double Damage, Expensive Stocks, Explosive Finale, Gravity Boots, Idol of Greed, Invisibility Cloak, Items To Bombs, Life Oscillation, Madstone, No Guarding, No Petals, No Revivals, No Stocks, One Hit KO and Time Limit)
-- Annoyance (contains Aaa Trap, Pixellation Trap, PowerPoint Trap, Scott The Woz Trap, Spam Trap and Syntax Jumpscare Trap)
-- Gameplay (contains Mach Speed Trap, Mirror Trap, Pie Trap, Rail Trap, Spike Ball Trap, Spring Trap, Swap Trap and Zoom Trap)
+- Annoyance (contains Aaa Trap, DVD Screensaver Trap, Pixellation Trap, PowerPoint Trap, Scott The Woz Trap, Spam Trap and Syntax Jumpscare Trap)
+- Gameplay (contains Flood Trap, Mach Speed Trap, Mirror Trap, Pie Trap, Rail Trap, Spike Ball Trap, Spring Trap, Swap Trap and Zoom Trap)
 - Mini-Game (contains Trivia Trap and Wordle Trap)
+</details>
 
-# Mod Compatibility Options
+<details>
+<summary>Mod Compatibility Options</summary>
 
 ## Sonic Mod
 
@@ -265,3 +287,4 @@ Adds the items from the [Potion Seller mod](https://gamebanana.com/mods/458058) 
 ## Lightning Mod
 
 Adds the Step Booster from the [Lightning mod](https://gamebanana.com/mods/690425) to the item pool.
+</details>
